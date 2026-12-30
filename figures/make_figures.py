@@ -274,7 +274,7 @@ def make_fig1() -> None:
 
 
 def make_fig2() -> None:
-    W, H = 1580, 645
+    W, H = 1580, 718
     svg = []
     svg.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{W}" viewBox="0 0 {W} {W}">')
     svg.append('<rect width="100%" height="100%" fill="#ffffff"/>')
@@ -361,12 +361,12 @@ def make_fig2() -> None:
     # Legend Panel A placed cleanly in open upper-left space (y around Q_10..Q_9, x = 30..100)
     # Wait: Q_11 text ends left of xa(228) ~ 616, starting around 360. Upper-left x=96..346 at y=ax1_y0+72..166 is 100% open!
     la_x, la_y = ax1_x0 + 14, ax1_y0 + 76
-    svg.append(f'<rect x="{la_x}" y="{la_y}" width="320" height="92" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1.0"/>')
+    svg.append(f'<rect x="{la_x}" y="{la_y}" width="346" height="92" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1.0"/>')
     svg.append(f'<rect x="{la_x+12}" y="{la_y+12}" width="10" height="10" fill="#15803d"/>')
     svg.append(f'<text x="{la_x+30}" y="{la_y+21}" class="leg">Proven LB (NEW LRAT/Lean Q_8 &gt;= 43)</text>')
 
     svg.append(f'<circle cx="{la_x+17}" cy="{la_y+39}" r="5.5" fill="#0b559f"/>')
-    svg.append(f'<text x="{la_x+30}" y="{la_y+43}" class="leg">UB from Lyle (2026) (Lean-certified here)</text>')
+    svg.append(f'<text x="{la_x+30}" y="{la_y+43}" class="leg">UB from Lyle (2026) (Lean here except Q_11)</text>')
 
     svg.append(f'<polygon points="{la_x+17},{la_y+54} {la_x+22.5},{la_y+59.5} {la_x+17},{la_y+65} {la_x+11.5},{la_y+59.5}" fill="#64748b"/>')
     svg.append(f'<text x="{la_x+30}" y="{la_y+63}" class="leg">Prior comparator UB (lit. or derived)</text>')
@@ -454,15 +454,15 @@ def make_fig2() -> None:
             svg.append(f'<text x="{cb_x + cb_w/2:.1f}" y="{cb_y + 24.5:.1f}" text-anchor="middle" '
                        'style="font-family: Helvetica, Arial, sans-serif; font-size: 9.8px; fill: #475569;">cap &lt;= 50%</text>')
 
-    # Legend Panel B
-    lb_x, lb_y = ax2_x0 + 14, ax2_y0 + ax2_h - 82
-    svg.append(f'<rect x="{lb_x}" y="{lb_y}" width="356" height="70" rx="5" fill="#ffffff" fill-opacity="0.96" stroke="#cbd5e1" stroke-width="1.0"/>')
-    svg.append(f'<rect x="{lb_x+12}" y="{lb_y+12}" width="16" height="11" fill="#94a3b8" stroke="#475569" stroke-width="0.9"/>')
-    svg.append(f'<text x="{lb_x+36}" y="{lb_y+21}" class="leg">Archived affine-layer orbit (comparator)</text>')
-    svg.append(f'<rect x="{lb_x+12}" y="{lb_y+32}" width="16" height="11" fill="#ea580c" stroke="#9a3412" stroke-width="0.9"/>')
-    svg.append(f'<text x="{lb_x+36}" y="{lb_y+41}" class="leg">Winning orbit (switched d=15..18; affine d=14)</text>')
-    svg.append(f'<line x1="{lb_x+12}" y1="{lb_y+57}" x2="{lb_x+28}" y2="{lb_y+57}" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,3"/>')
-    svg.append(f'<text x="{lb_x+36}" y="{lb_y+61}" class="leg">100% 4-phase layer capacity (8 * 2^(d-7))</text>')
+    # Legend Panel B placed cleanly below x-axis label (zero overlap with bars!)
+    lb_x, lb_y = ax2_x0, ax2_y0 + ax2_h + 64
+    svg.append(f'<rect x="{lb_x}" y="{lb_y}" width="658" height="48" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.0"/>')
+    svg.append(f'<rect x="{lb_x+14}" y="{lb_y+10}" width="15" height="10" fill="#94a3b8" stroke="#475569" stroke-width="0.9"/>')
+    svg.append(f'<text x="{lb_x+36}" y="{lb_y+19}" class="leg">Archived affine-layer orbit (comparator)</text>')
+    svg.append(f'<rect x="{lb_x+306}" y="{lb_y+10}" width="15" height="10" fill="#ea580c" stroke="#9a3412" stroke-width="0.9"/>')
+    svg.append(f'<text x="{lb_x+328}" y="{lb_y+19}" class="leg">Winning orbit (switched d=15..18; affine d=14)</text>')
+    svg.append(f'<line x1="{lb_x+14}" y1="{lb_y+35}" x2="{lb_x+29}" y2="{lb_y+35}" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,3"/>')
+    svg.append(f'<text x="{lb_x+36}" y="{lb_y+39}" class="leg">100% 4-phase layer capacity (8 * 2^(d-7))</text>')
 
     svg.append("</svg>")
     render_svg_to_png("\n".join(svg), OUT_DIR / "fig2_cds_and_switching.png", 3600)

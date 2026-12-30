@@ -1,0 +1,139 @@
+{
+  "title": "Spread-3 Circuit Codes in Q_11..Q_18 via Nonlinear Coset Switching, Exact Q_8 Connected Domination Lower Bound (gamma_c >= 43), FQ_10 Dominating 64-Cycle Exclusion, and Pure-Kernel Lean 4 Proofs",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-30",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "description": "Self-contained formalization, verified witnesses, LRAT proofs, and replay scripts for spread-3 circuit codes K(d, 3) in binary hypercubes Q_d and connected domination in Q_n and FQ_n, continuing Lyle (2026, doi:10.5281/zenodo.25790523). New results: (1) verified spread-3 circuit codes for d = 11..18 of lengths 192 (two non-isomorphic Q_11 embeddings), 312, 512, 960, 2048 (full 256/256 switched orbit), 4008, 8160 (93.39% of ceiling), and 15824 (96.58% of ceiling; +203.6% over Byrnes's d = 18 compiled baseline 5212, which is a Singleton generic one-dimension extension of d = 17); (2) an Affine-Layer Parity Obstruction Theorem and a four-support affine stabilizer cap at n = 15, bypassed by a Nonlinear Coset-Switching construction extending classical perfect-code component switching; (3) the strict lower bound gamma_c(Q_8) >= 43 (narrowing [42, 46] to [43, 46], implying L(Q_8) <= 213 and OEIS A052185(8) >= 43, with A052184(8) >= 44 already known from Blass et al. 2001 Corollary 1), proved end-to-end in pure Init-only Lean 4.37.1 via parity-interval reduction and a 578-clause, 229-step pure-RUP LRAT refutation, cross-checked by exhaustive C++20 prefix search; (4) a 177,077-step pure-RUP LRAT refutation ruling out all dominating 64-cycles in FQ_10 and all ambient-antipodal spread-3 128-cycles in Q_10 (unrestricted size-64 CDSs in FQ_10 remain open); and (5) a pure Init-only Lean 4.37.1 library (zero Mathlib, zero sorry, zero native_decide, standard axioms only) certifying the finite K(10..18, 3) witnesses, the previously published C_128 and five CDS upper-bound witnesses from doi:10.5281/zenodo.25790523, exact K(10, 3) = gamma_c(Q_10) = 128, Singleton's doubling step on the d = 10, 11 seeds, and gamma_c(Q_8) >= 43.",
+  "keywords": [
+    "circuit codes",
+    "spread-3 circuit codes",
+    "hypercube",
+    "folded cube",
+    "connected domination",
+    "maximum-leaf spanning tree",
+    "extended Hamming codes",
+    "coset switching",
+    "LRAT",
+    "Lean 4",
+    "formal verification",
+    "OEIS A052185",
+    "OEIS A404241",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25790523",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25167148",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24916094",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/PL00001292",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0903.2749",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1908.08817",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1604.02755",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1201.1647",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1905.13292",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1109/PGEC.1966.264382",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/321406.321414",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.1974.1055267",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10623-008-9202-x",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/0604040",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/18.335887",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1023/a:1017150214026",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0166-218X(00)00352-8",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.2010.2046197",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/18.669420",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10878-013-9630-z",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9783110754216-013",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, witnesses, or Lean 4 formalization, please cite it as below."
+title: "Spread-3 Circuit Codes in Q_11..Q_18 via Nonlinear Coset Switching, Exact Q_8 Connected Domination Lower Bound (gamma_c >= 43), FQ_10 Dominating 64-Cycle Exclusion, and Pure-Kernel Lean 4 Proofs"
+type: software
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - family-names: Lyle
+    given-names: Wayde
+    affiliation: "Independent (Isle of Man)"
+    orcid: "https://orcid.org/0009-0002-3379-4540"
+keywords:
+  - circuit codes
+  - hypercube
+  - folded hypercube
+  - connected domination
+  - nonlinear coset switching
+  - LRAT
+  - Lean 4
+references:
+  - type: dataset
+    title: "Exact Connected Domination Number of Q_10 (gamma_c = 128, L = 896), New Upper Bounds for Hypercubes and Folded Cubes, and Verified Domatic Partitions"
+    authors:
+      - family-names: Lyle
+        given-names: Wayde
+        orcid: "https://orcid.org/0009-0002-3379-4540"
+    year: 2026
+    doi: "10.5281/zenodo.25790523"
+    url: "https://github.com/waydelyle/hypercube-connected-domination-records"

@@ -1,0 +1,6 @@
+lean4_project/.lake/
+__pycache__/
+*.pyc
+.DS_Store
+*.o
+*.out
